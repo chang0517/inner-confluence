@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+/data/
+/storage/
+.migrator-state/
+coverage/
+.DS_Store
