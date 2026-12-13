@@ -3,10 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "bin": { "ic-migrate": "dist/cli.js" },
+  "bin": {
+    "ic-migrate": "dist/cli.js"
+  },
   "scripts": {
     "cli": "tsx src/cli.ts",
-    "build": "esbuild src/cli.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/cli.js --packages=external"
+    "build": "node ../../scripts/bundle.mjs dist src/cli.ts"
   },
   "dependencies": {
     "@ic/storage-format": "0.1.0",

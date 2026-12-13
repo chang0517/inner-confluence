@@ -1,0 +1,420 @@
+{
+  "milestones": [
+    {
+      "title": "M1 운영 준비",
+      "due": "2027-01-29"
+    },
+    {
+      "title": "M2 이관 준비 + 파일럿",
+      "due": "2027-02-26"
+    },
+    {
+      "title": "M3 기능 동등성",
+      "due": "2027-03-26"
+    },
+    {
+      "title": "M4 본 이관",
+      "due": "2027-04-16"
+    },
+    {
+      "title": "M5 컷오버",
+      "due": "2027-04-30"
+    },
+    {
+      "title": "M6 해지·안정화",
+      "due": "2027-05-31"
+    },
+    {
+      "title": "Backlog",
+      "due": null
+    }
+  ],
+  "labels": [
+    {
+      "name": "epic:platform",
+      "color": "5319e7"
+    },
+    {
+      "name": "epic:web",
+      "color": "5319e7"
+    },
+    {
+      "name": "epic:plugins",
+      "color": "5319e7"
+    },
+    {
+      "name": "epic:migration",
+      "color": "5319e7"
+    },
+    {
+      "name": "epic:ops",
+      "color": "5319e7"
+    },
+    {
+      "name": "epic:pmo",
+      "color": "5319e7"
+    },
+    {
+      "name": "priority:P0",
+      "color": "b60205"
+    },
+    {
+      "name": "priority:P1",
+      "color": "d93f0b"
+    },
+    {
+      "name": "priority:P2",
+      "color": "fbca04"
+    },
+    {
+      "name": "priority:P3",
+      "color": "c2e0c6"
+    },
+    {
+      "name": "type:feature",
+      "color": "0e8a16"
+    },
+    {
+      "name": "type:bug",
+      "color": "0e8a16"
+    },
+    {
+      "name": "type:chore",
+      "color": "0e8a16"
+    },
+    {
+      "name": "type:docs",
+      "color": "0e8a16"
+    },
+    {
+      "name": "type:migration-wave",
+      "color": "0e8a16"
+    }
+  ],
+  "issues": [
+    {
+      "id": "PLT-01",
+      "title": "[PLT-01] OIDC/SAML SSO 네이티브 연동",
+      "epic": "platform",
+      "estimate_md": 5.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P0",
+      "body": "OIDC/SAML SSO 네이티브 연동\n\n- 에픽: 플랫폼\n- 추정: 5 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-02",
+      "title": "[PLT-02] SCIM/LDAP 사용자·그룹 동기화",
+      "epic": "platform",
+      "estimate_md": 5.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P1",
+      "body": "SCIM/LDAP 사용자·그룹 동기화\n\n- 에픽: 플랫폼\n- 추정: 5 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-03",
+      "title": "[PLT-03] 이메일 알림(즉시/일일 요약) 플러그인",
+      "epic": "platform",
+      "estimate_md": 3.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P1",
+      "body": "이메일 알림(즉시/일일 요약) 플러그인\n\n- 에픽: 플랫폼\n- 추정: 3 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-04",
+      "title": "[PLT-04] 휴지통 자동 영구 삭제·보존 정책 스케줄러",
+      "epic": "platform",
+      "estimate_md": 2.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P2",
+      "body": "휴지통 자동 영구 삭제·보존 정책 스케줄러\n\n- 에픽: 플랫폼\n- 추정: 2 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-05",
+      "title": "[PLT-05] 성능 테스트 및 인덱스 튜닝 (권한 함수 캐시 포함)",
+      "epic": "platform",
+      "estimate_md": 4.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P0",
+      "body": "성능 테스트 및 인덱스 튜닝 (권한 함수 캐시 포함)\n\n- 에픽: 플랫폼\n- 추정: 4 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-06",
+      "title": "[PLT-06] PDF/Word 내보내기",
+      "epic": "platform",
+      "estimate_md": 4.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "PDF/Word 내보내기\n\n- 에픽: 플랫폼\n- 추정: 4 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-07",
+      "title": "[PLT-07] 블로그 게시물",
+      "epic": "platform",
+      "estimate_md": 4.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "블로그 게시물\n\n- 에픽: 플랫폼\n- 추정: 4 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-08",
+      "title": "[PLT-08] 공간 내보내기/가져오기(백업용)",
+      "epic": "platform",
+      "estimate_md": 3.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "공간 내보내기/가져오기(백업용)\n\n- 에픽: 플랫폼\n- 추정: 3 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLT-09",
+      "title": "[PLT-09] 실시간 공동 편집(Yjs) PoC",
+      "epic": "platform",
+      "estimate_md": 8.0,
+      "milestone": "Backlog",
+      "priority": "P3",
+      "body": "실시간 공동 편집(Yjs) PoC\n\n- 에픽: 플랫폼\n- 추정: 8 MD\n- 마일스톤: Backlog\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "WEB-01",
+      "title": "[WEB-01] 이미지 붙여넣기/드래그 업로드",
+      "epic": "web",
+      "estimate_md": 2.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P1",
+      "body": "이미지 붙여넣기/드래그 업로드\n\n- 에픽: 웹\n- 추정: 2 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "WEB-02",
+      "title": "[WEB-02] @멘션 자동완성, 페이지 링크 선택기",
+      "epic": "web",
+      "estimate_md": 3.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P1",
+      "body": "@멘션 자동완성, 페이지 링크 선택기\n\n- 에픽: 웹\n- 추정: 3 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "WEB-03",
+      "title": "[WEB-03] 페이지 트리 드래그 앤 드롭 이동",
+      "epic": "web",
+      "estimate_md": 2.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "페이지 트리 드래그 앤 드롭 이동\n\n- 에픽: 웹\n- 추정: 2 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "WEB-04",
+      "title": "[WEB-04] 매크로 파라미터 폼 UI (JSON 대신)",
+      "epic": "web",
+      "estimate_md": 3.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P1",
+      "body": "매크로 파라미터 폼 UI (JSON 대신)\n\n- 에픽: 웹\n- 추정: 3 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "WEB-05",
+      "title": "[WEB-05] 인라인 댓글 (본문 위치 고정)",
+      "epic": "web",
+      "estimate_md": 4.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "인라인 댓글 (본문 위치 고정)\n\n- 에픽: 웹\n- 추정: 4 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "WEB-06",
+      "title": "[WEB-06] 접근성/모바일 대응 점검",
+      "epic": "web",
+      "estimate_md": 2.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "접근성/모바일 대응 점검\n\n- 에픽: 웹\n- 추정: 2 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLG-01",
+      "title": "[PLG-01] draw.io/Gliffy 미리보기 렌더링",
+      "epic": "plugins",
+      "estimate_md": 3.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P0",
+      "body": "draw.io/Gliffy 미리보기 렌더링\n\n- 에픽: 플러그인\n- 추정: 3 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLG-02",
+      "title": "[PLG-02] 페이지 속성 / 속성 보고서",
+      "epic": "plugins",
+      "estimate_md": 4.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P1",
+      "body": "페이지 속성 / 속성 보고서\n\n- 에픽: 플러그인\n- 추정: 4 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLG-03",
+      "title": "[PLG-03] Jira JQL 표 렌더링 (서버측 API 호출)",
+      "epic": "plugins",
+      "estimate_md": 3.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P2",
+      "body": "Jira JQL 표 렌더링 (서버측 API 호출)\n\n- 에픽: 플러그인\n- 추정: 3 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PLG-04",
+      "title": "[PLG-04] Slack/Teams 알림 템플릿",
+      "epic": "plugins",
+      "estimate_md": 1.0,
+      "milestone": "M3 기능 동등성",
+      "priority": "P3",
+      "body": "Slack/Teams 알림 템플릿\n\n- 에픽: 플러그인\n- 추정: 1 MD\n- 마일스톤: M3 기능 동등성\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-01",
+      "title": "[MIG-01] 운영 Confluence 대상 assess 실행·분석 보고",
+      "epic": "migration",
+      "estimate_md": 2.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P0",
+      "body": "운영 Confluence 대상 assess 실행·분석 보고\n\n- 에픽: 이관\n- 추정: 2 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-02",
+      "title": "[MIG-02] 사용자 매핑 CSV 확보, 퇴사자 처리 방침",
+      "epic": "migration",
+      "estimate_md": 2.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P0",
+      "body": "사용자 매핑 CSV 확보, 퇴사자 처리 방침\n\n- 에픽: 이관\n- 추정: 2 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-03",
+      "title": "[MIG-03] 공간 권한 자동 매핑 (space permission API/관리 콘솔 내보내기)",
+      "epic": "migration",
+      "estimate_md": 3.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P1",
+      "body": "공간 권한 자동 매핑 (space permission API/관리 콘솔 내보내기)\n\n- 에픽: 이관\n- 추정: 3 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-04",
+      "title": "[MIG-04] 파일럿 이관·검증·피드백",
+      "epic": "migration",
+      "estimate_md": 5.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P0",
+      "body": "파일럿 이관·검증·피드백\n\n- 에픽: 이관\n- 추정: 5 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-05",
+      "title": "[MIG-05] 미지원 매크로 대응(사용자 매크로 포함)",
+      "epic": "migration",
+      "estimate_md": 4.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P0",
+      "body": "미지원 매크로 대응(사용자 매크로 포함)\n\n- 에픽: 이관\n- 추정: 4 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-06",
+      "title": "[MIG-06] 사내 메신저/문서의 구 Confluence 링크 일괄 치환 도구",
+      "epic": "migration",
+      "estimate_md": 3.0,
+      "milestone": "M4 본 이관",
+      "priority": "P1",
+      "body": "사내 메신저/문서의 구 Confluence 링크 일괄 치환 도구\n\n- 에픽: 이관\n- 추정: 3 MD\n- 마일스톤: M4 본 이관\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-07",
+      "title": "[MIG-07] 블로그 게시물 이관",
+      "epic": "migration",
+      "estimate_md": 2.0,
+      "milestone": "M4 본 이관",
+      "priority": "P2",
+      "body": "블로그 게시물 이관\n\n- 에픽: 이관\n- 추정: 2 MD\n- 마일스톤: M4 본 이관\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-08",
+      "title": "[MIG-08] 웨이브 1~3 실행 및 리포트",
+      "epic": "migration",
+      "estimate_md": 10.0,
+      "milestone": "M4 본 이관",
+      "priority": "P0",
+      "body": "웨이브 1~3 실행 및 리포트\n\n- 에픽: 이관\n- 추정: 10 MD\n- 마일스톤: M4 본 이관\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-09",
+      "title": "[MIG-09] Confluence REST v2 어댑터 (v1 폐기 대비)",
+      "epic": "migration",
+      "estimate_md": 4.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P1",
+      "body": "Confluence REST v2 어댑터 (v1 폐기 대비)\n\n- 에픽: 이관\n- 추정: 4 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "MIG-10",
+      "title": "[MIG-10] 대용량 첨부 스트리밍 처리 (메모리 사용 제한)",
+      "epic": "migration",
+      "estimate_md": 2.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P1",
+      "body": "대용량 첨부 스트리밍 처리 (메모리 사용 제한)\n\n- 에픽: 이관\n- 추정: 2 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "OPS-01",
+      "title": "[OPS-01] 운영 인프라(HA DB, S3, LB, HTTPS) 구축",
+      "epic": "ops",
+      "estimate_md": 5.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P0",
+      "body": "운영 인프라(HA DB, S3, LB, HTTPS) 구축\n\n- 에픽: 운영\n- 추정: 5 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "OPS-02",
+      "title": "[OPS-02] 백업/복구 리허설",
+      "epic": "ops",
+      "estimate_md": 2.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P0",
+      "body": "백업/복구 리허설\n\n- 에픽: 운영\n- 추정: 2 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "OPS-03",
+      "title": "[OPS-03] 모니터링·알람 대시보드",
+      "epic": "ops",
+      "estimate_md": 2.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P1",
+      "body": "모니터링·알람 대시보드\n\n- 에픽: 운영\n- 추정: 2 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "OPS-04",
+      "title": "[OPS-04] 보안 점검(모의해킹, 의존성 스캔)",
+      "epic": "ops",
+      "estimate_md": 3.0,
+      "milestone": "M1 운영 준비",
+      "priority": "P0",
+      "body": "보안 점검(모의해킹, 의존성 스캔)\n\n- 에픽: 운영\n- 추정: 3 MD\n- 마일스톤: M1 운영 준비\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "OPS-05",
+      "title": "[OPS-05] 컷오버 실행·하이퍼케어",
+      "epic": "ops",
+      "estimate_md": 5.0,
+      "milestone": "M5 컷오버",
+      "priority": "P0",
+      "body": "컷오버 실행·하이퍼케어\n\n- 에픽: 운영\n- 추정: 5 MD\n- 마일스톤: M5 컷오버\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PMO-01",
+      "title": "[PMO-01] 전사 커뮤니케이션 및 사용자 교육 자료",
+      "epic": "pmo",
+      "estimate_md": 3.0,
+      "milestone": "M2 이관 준비 + 파일럿",
+      "priority": "P1",
+      "body": "전사 커뮤니케이션 및 사용자 교육 자료\n\n- 에픽: 관리\n- 추정: 3 MD\n- 마일스톤: M2 이관 준비 + 파일럿\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    },
+    {
+      "id": "PMO-02",
+      "title": "[PMO-02] Confluence 라이선스 해지 및 비용 보고",
+      "epic": "pmo",
+      "estimate_md": 1.0,
+      "milestone": "M6 해지·안정화",
+      "priority": "P0",
+      "body": "Confluence 라이선스 해지 및 비용 보고\n\n- 에픽: 관리\n- 추정: 1 MD\n- 마일스톤: M6 해지·안정화\n- 상세: docs/project/wbs.md, docs/project/roadmap.md\n\n## 완료 기준\n- [ ] 구현/작업 완료\n- [ ] 테스트(해당 시) 및 문서 갱신\n- [ ] 리뷰 승인"
+    }
+  ]
+}

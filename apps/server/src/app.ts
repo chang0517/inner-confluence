@@ -118,7 +118,8 @@ export async function buildApp(opts: BuildOptions = {}): Promise<{ app: FastifyI
   // 웹 SPA 정적 파일 제공 (빌드 결과가 있을 때)
   const webDir = cfg.webDistDir ?? path.resolve(process.cwd(), '../web/dist');
   if (fs.existsSync(path.join(webDir, 'index.html'))) {
-    await app.register(fastifyStatic, { root: webDir, wildcard: false });
+    await app.register(fastifyStatic, { root: webDir, wildcard: true, index: false });
+    app.get('/', (_req, reply) => reply.sendFile('index.html'));
     app.setNotFoundHandler((req, reply) => {
       if (req.url.startsWith('/api/')) return reply.code(404).send({ error: 'not_found', message: '찾을 수 없습니다.' });
       return reply.sendFile('index.html');

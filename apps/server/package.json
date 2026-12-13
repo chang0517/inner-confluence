@@ -8,7 +8,7 @@
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
     "migrate": "tsx src/migrate.ts",
-    "build": "esbuild src/index.ts src/migrate.ts --bundle --platform=node --format=esm --target=node22 --outdir=dist --packages=external --sourcemap && cp -r migrations dist/"
+    "build": "node ../../scripts/bundle.mjs dist src/index.ts src/migrate.ts && rm -rf dist/migrations && cp -r migrations dist/"
   },
   "dependencies": {
     "@fastify/cookie": "^11.0.0",

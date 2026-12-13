@@ -1,0 +1,35 @@
+# 로컬/단일 서버 구성. 운영은 docs/operations.md 참고 (DB 이중화, 백업, 오브젝트 스토리지)
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ic
+      POSTGRES_PASSWORD: ic
+      POSTGRES_DB: inner_confluence
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ic"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://ic:ic@db:5432/inner_confluence
+      SESSION_SECRET: ${SESSION_SECRET:-change-me-to-a-long-random-string}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8080}
+      BOOTSTRAP_ADMIN_EMAIL: ${BOOTSTRAP_ADMIN_EMAIL:-admin@example.com}
+      BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD:-change-me-now}
+      STORAGE_DRIVER: local
+    ports:
+      - "8080:8080"
+    volumes:
+      - app-data:/data
+
+volumes:
+  db-data:
+  app-data:
