@@ -1,0 +1,18 @@
+{
+  "name": "@ic/migrator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "ic-migrate": "dist/cli.js" },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "build": "esbuild src/cli.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/cli.js --packages=external"
+  },
+  "dependencies": {
+    "@ic/storage-format": "0.1.0",
+    "domhandler": "^5.0.3",
+    "entities": "^6.0.0",
+    "fast-xml-parser": "^5.0.0",
+    "htmlparser2": "^12.0.0"
+  }
+}

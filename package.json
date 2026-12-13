@@ -1,0 +1,32 @@
+{
+  "name": "inner-confluence",
+  "private": true,
+  "version": "0.1.0",
+  "description": "사내 위키 플랫폼 (Confluence 대체) — 서버, 웹, 플러그인, 이관 도구",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "plugins/*",
+    "apps/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev -w @ic/server",
+    "dev:web": "npm run dev -w @ic/web",
+    "db:migrate": "npm run migrate -w @ic/server",
+    "build": "npm run build -w @ic/server && npm run build -w @ic/web && npm run build -w @ic/migrator",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "migrate:confluence": "npm run cli -w @ic/migrator --"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
